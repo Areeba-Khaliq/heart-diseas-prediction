@@ -29,6 +29,8 @@ This project uses machine learning to predict whether a patient has heart diseas
 - Chest pain marked "asymptomatic", being male, ST depression and exercise-induced angina were the strongest signs of heart disease in this data.
 - Tuning raised the cross-validation scores but did not improve the test scores.
 
+**Try the app:** [Heart Disease Predictor on Hugging Face](https://huggingface.co/spaces/Areeba73/heart-disease-predictor)
+
 ## Dataset
 
 The data has 920 patients from Cleveland, Hungary, Switzerland and Long Beach.
